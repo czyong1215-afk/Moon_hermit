@@ -1,0 +1,13 @@
+website title: Google
+____________________
+found 11:
+Gmail: https://mail.google.com/mail/&ogbl
+Images: https://www.google.com/imghp?hl=en&ogbl
+: https://www.google.com.my/intl/en/about/products
+Sign in: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/&ec=GAZAmgQ
+Advanced search: /advanced_search?hl=en-MY&authuser=0
+Bahasa Melayu: https://www.google.com/setprefs?sig=0_Zm97eDXWIgq18PEp9H6gb3EmOt8%3D&hl=ms&source=homepage&sa=X&ved=0ahUKEwjZxKbX5saTAxUvE7kGHYiuHaMQ2ZgBCAU
+Advertising: /intl/en/ads/
+Business Solutions: http://www.google.com.my/intl/en/services/
+About Google: /intl/en/about.html
+Privacy: /intl/en/policies/privacy/

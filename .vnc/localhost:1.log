@@ -1,0 +1,1089 @@
+29/03/26 07:09:56 Xvnc version TightVNC-1.3.10
+29/03/26 07:09:56 Copyright (C) 2000-2009 TightVNC Group
+29/03/26 07:09:56 Copyright (C) 1999 AT&T Laboratories Cambridge
+29/03/26 07:09:56 All Rights Reserved.
+29/03/26 07:09:56 See http://www.tightvnc.com/ for information on TightVNC
+29/03/26 07:09:56 Desktop name 'X' (localhost:1)
+29/03/26 07:09:56 Protocol versions supported: 3.3, 3.7, 3.8, 3.7t, 3.8t
+29/03/26 07:09:56 Listening for VNC connections on TCP port 5901
+Font directory '/usr/share/fonts/X11/75dpi/' not found - ignoring
+Font directory '/usr/share/fonts/X11/100dpi/' not found - ignoring
+xrdb: No such file or directory
+xrdb: can't open file '/root/.Xresources'
+
+29/03/26 07:39:39 Got connection from client 127.0.0.1
+29/03/26 07:39:39 Using protocol version 3.8
+29/03/26 07:39:58 Full-control authentication passed by 127.0.0.1
+29/03/26 07:39:58 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+29/03/26 07:39:58 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+29/03/26 07:39:58 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+29/03/26 07:39:58 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+29/03/26 07:39:58 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+29/03/26 07:39:58 Using zlib encoding for client 127.0.0.1
+29/03/26 07:39:58 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+29/03/26 07:39:58 Enabling full-color cursor updates for client 127.0.0.1
+29/03/26 07:39:58 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+29/03/26 07:39:58 Pixel format for client 127.0.0.1:
+29/03/26 07:39:58   8 bpp, depth 6
+29/03/26 07:39:58   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+29/03/26 07:39:58 Using raw encoding for client 127.0.0.1
+29/03/26 07:39:58 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+29/03/26 07:39:58 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+29/03/26 07:39:58 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+29/03/26 07:39:58 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+29/03/26 07:39:58 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+29/03/26 07:39:58 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+29/03/26 07:39:58 Enabling full-color cursor updates for client 127.0.0.1
+29/03/26 07:39:59 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+29/03/26 07:39:59 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+29/03/26 07:39:59 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+29/03/26 07:39:59 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+29/03/26 07:39:59 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+29/03/26 07:39:59 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+29/03/26 07:39:59 Using zlib encoding for client 127.0.0.1
+29/03/26 07:39:59 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+29/03/26 07:39:59 Enabling full-color cursor updates for client 127.0.0.1
+29/03/26 07:39:59 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+29/03/26 07:39:59 Pixel format for client 127.0.0.1:
+29/03/26 07:39:59   32 bpp, depth 24, little endian
+29/03/26 07:39:59   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+29/03/26 07:39:59   no translation needed
+29/03/26 07:47:00 KbdAddEvent: unknown KeySym 0xffeb - allocating KeyCode 89
+29/03/26 07:47:34 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+29/03/26 07:47:34 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+29/03/26 07:47:34 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+29/03/26 07:47:34 Using hextile encoding for client 127.0.0.1
+29/03/26 07:47:34 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+29/03/26 07:47:34 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+29/03/26 07:47:34 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+29/03/26 07:47:34 Enabling full-color cursor updates for client 127.0.0.1
+29/03/26 07:47:34 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+29/03/26 08:49:40 KbdAddEvent: unknown KeySym 0xad3 - allocating KeyCode 90
+29/03/26 08:50:08 KbdAddEvent: unknown KeySym 0x1005c1d - allocating KeyCode 91
+29/03/26 08:50:08 KbdAddEvent: unknown KeySym 0x1008bd5 - allocating KeyCode 92
+29/03/26 08:52:00 KbdAddEvent: unknown KeySym 0xad2 - allocating KeyCode 93
+29/03/26 08:57:03 KbdAddEvent: unknown KeySym 0x100ff5b - allocating KeyCode 94
+29/03/26 09:29:43 KbdAddEvent: unknown KeySym 0x100ff02 - allocating KeyCode 95
+29/03/26 10:27:42 KbdAddEvent: unknown KeySym 0x100ff09 - allocating KeyCode 96
+30/03/26 00:57:02 Client 127.0.0.1 gone
+30/03/26 00:57:02 Statistics:
+30/03/26 00:57:02   key events received 2692, pointer events 40920
+30/03/26 00:57:02   framebuffer updates 14918, rectangles 29409, bytes 452599672
+30/03/26 00:57:02     cursor shape updates 912, bytes 1366736
+30/03/26 00:57:02     raw rectangles 34, bytes 17100
+30/03/26 00:57:02     copyRect rectangles 329, bytes 5264
+30/03/26 00:57:02     hextile rectangles 27462, bytes 450636793
+30/03/26 00:57:02     zlib rectangles 672, bytes 573779
+30/03/26 00:57:02   raw bytes equivalent -335463832, compression ratio -0.743447
+
+30/03/26 02:31:30 Got connection from client 127.0.0.1
+30/03/26 02:31:30 Using protocol version 3.8
+30/03/26 02:31:50 Full-control authentication passed by 127.0.0.1
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+30/03/26 02:31:50 Using zlib encoding for client 127.0.0.1
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+30/03/26 02:31:50 Enabling full-color cursor updates for client 127.0.0.1
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+30/03/26 02:31:50 Pixel format for client 127.0.0.1:
+30/03/26 02:31:50   8 bpp, depth 6
+30/03/26 02:31:50   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+30/03/26 02:31:50 Using raw encoding for client 127.0.0.1
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+30/03/26 02:31:50 Enabling full-color cursor updates for client 127.0.0.1
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+30/03/26 02:31:50 Using zlib encoding for client 127.0.0.1
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+30/03/26 02:31:50 Enabling full-color cursor updates for client 127.0.0.1
+30/03/26 02:31:50 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+30/03/26 02:31:50 Pixel format for client 127.0.0.1:
+30/03/26 02:31:50   32 bpp, depth 24, little endian
+30/03/26 02:31:50   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+30/03/26 02:31:50   no translation needed
+30/03/26 03:25:17 KbdAddEvent: unknown KeySym 0x100ff08 - allocating KeyCode 97
+30/03/26 03:32:28 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+30/03/26 03:32:28 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+30/03/26 03:32:28 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+30/03/26 03:32:28 Using hextile encoding for client 127.0.0.1
+30/03/26 03:32:28 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+30/03/26 03:32:28 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+30/03/26 03:32:28 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+30/03/26 03:32:28 Enabling full-color cursor updates for client 127.0.0.1
+30/03/26 03:32:28 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+30/03/26 04:11:58 KbdAddEvent: unknown KeySym 0x1002714 - allocating KeyCode 98
+30/03/26 04:14:16 KbdAddEvent: unknown KeySym 0x1002718 - allocating KeyCode 99
+30/03/26 08:01:54 KbdAddEvent: unknown KeySym 0x1006293 - allocating KeyCode 100
+30/03/26 08:01:54 KbdAddEvent: unknown KeySym 0x1004f4f - allocating KeyCode 101
+30/03/26 08:01:59 KbdAddEvent: unknown KeySym 0x10053bb - allocating KeyCode 102
+30/03/26 08:04:28 KbdAddEvent: unknown KeySym 0x100ff05 - allocating KeyCode 103
+02/04/26 04:10:29 Client 127.0.0.1 gone
+02/04/26 04:10:29 Statistics:
+02/04/26 04:10:29   key events received 20347, pointer events 85854
+02/04/26 04:10:29   framebuffer updates 79719, rectangles 135280, bytes 1190122270
+02/04/26 04:10:29     cursor shape updates 2795, bytes 4013346
+02/04/26 04:10:29     raw rectangles 74, bytes 17976
+02/04/26 04:10:29     copyRect rectangles 3, bytes 48
+02/04/26 04:10:29     hextile rectangles 130373, bytes 1184182054
+02/04/26 04:10:29     zlib rectangles 2035, bytes 1908846
+02/04/26 04:10:29   raw bytes equivalent 584962372, compression ratio 0.493178
+
+02/04/26 04:10:30 Got connection from client 127.0.0.1
+02/04/26 04:10:30 Using protocol version 3.8
+02/04/26 04:10:58 Full-control authentication passed by 127.0.0.1
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:10:58 Using zlib encoding for client 127.0.0.1
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:10:58 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:10:58 Pixel format for client 127.0.0.1:
+02/04/26 04:10:58   8 bpp, depth 6
+02/04/26 04:10:58   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:10:58 Using raw encoding for client 127.0.0.1
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:10:58 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:10:58 Using zlib encoding for client 127.0.0.1
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:10:58 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:10:58 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:10:58 Pixel format for client 127.0.0.1:
+02/04/26 04:10:58   32 bpp, depth 24, little endian
+02/04/26 04:10:58   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:10:58   no translation needed
+02/04/26 04:11:12 Client 127.0.0.1 gone
+02/04/26 04:11:12 Statistics:
+02/04/26 04:11:12   key events received 0, pointer events 175
+02/04/26 04:11:12   framebuffer updates 84, rectangles 256, bytes 542425
+02/04/26 04:11:12     cursor shape updates 13, bytes 16452
+02/04/26 04:11:12     raw rectangles 1, bytes 16396
+02/04/26 04:11:12     zlib rectangles 242, bytes 509577
+02/04/26 04:11:12   raw bytes equivalent 12963100, compression ratio 24.645942
+
+02/04/26 04:11:22 Got connection from client 127.0.0.1
+02/04/26 04:11:22 Using protocol version 3.8
+02/04/26 04:11:33 Full-control authentication passed by 127.0.0.1
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:11:33 Using zlib encoding for client 127.0.0.1
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:11:33 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:11:33 Pixel format for client 127.0.0.1:
+02/04/26 04:11:33   8 bpp, depth 6
+02/04/26 04:11:33   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:11:33 Using raw encoding for client 127.0.0.1
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:11:33 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:11:33 Using zlib encoding for client 127.0.0.1
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:11:33 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:11:33 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:11:33 Pixel format for client 127.0.0.1:
+02/04/26 04:11:33   32 bpp, depth 24, little endian
+02/04/26 04:11:33   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:11:33   no translation needed
+02/04/26 04:11:53 Client 127.0.0.1 gone
+02/04/26 04:11:53 Statistics:
+02/04/26 04:11:53   key events received 0, pointer events 309
+02/04/26 04:11:53   framebuffer updates 82, rectangles 237, bytes 436708
+02/04/26 04:11:53     cursor shape updates 7, bytes 7236
+02/04/26 04:11:53     raw rectangles 1, bytes 16396
+02/04/26 04:11:53     zlib rectangles 229, bytes 413076
+02/04/26 04:11:53   raw bytes equivalent 10681112, compression ratio 24.870334
+
+02/04/26 04:11:56 Got connection from client 127.0.0.1
+02/04/26 04:11:56 Using protocol version 3.8
+02/04/26 04:11:57 Full-control authentication passed by 127.0.0.1
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:11:57 Using zlib encoding for client 127.0.0.1
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:11:57 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:11:57 Pixel format for client 127.0.0.1:
+02/04/26 04:11:57   8 bpp, depth 6
+02/04/26 04:11:57   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:11:57 Using raw encoding for client 127.0.0.1
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:11:57 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:11:57 Using zlib encoding for client 127.0.0.1
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:11:57 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:11:57 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:11:57 Pixel format for client 127.0.0.1:
+02/04/26 04:11:57   32 bpp, depth 24, little endian
+02/04/26 04:11:57   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:11:57   no translation needed
+02/04/26 04:12:00 Client 127.0.0.1 gone
+02/04/26 04:12:00 Statistics:
+02/04/26 04:12:00   key events received 0, pointer events 2
+02/04/26 04:12:00   framebuffer updates 9, rectangles 66, bytes 143052
+02/04/26 04:12:00     cursor shape updates 4, bytes 3480
+02/04/26 04:12:00     raw rectangles 1, bytes 16396
+02/04/26 04:12:00     zlib rectangles 61, bytes 123176
+02/04/26 04:12:00   raw bytes equivalent 5033816, compression ratio 36.066088
+
+02/04/26 04:12:36 Got connection from client 127.0.0.1
+02/04/26 04:12:36 Using protocol version 3.8
+02/04/26 04:12:38 Full-control authentication passed by 127.0.0.1
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:12:38 Using zlib encoding for client 127.0.0.1
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:12:38 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:12:38 Pixel format for client 127.0.0.1:
+02/04/26 04:12:38   8 bpp, depth 6
+02/04/26 04:12:38   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:12:38 Using raw encoding for client 127.0.0.1
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:12:38 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:12:38 Using zlib encoding for client 127.0.0.1
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:12:38 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:12:38 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:12:38 Pixel format for client 127.0.0.1:
+02/04/26 04:12:38   32 bpp, depth 24, little endian
+02/04/26 04:12:38   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:12:38   no translation needed
+02/04/26 04:14:06 Client 127.0.0.1 gone
+02/04/26 04:14:06 Statistics:
+02/04/26 04:14:06   key events received 0, pointer events 604
+02/04/26 04:14:06   framebuffer updates 139, rectangles 357, bytes 936690
+02/04/26 04:14:06     cursor shape updates 7, bytes 7692
+02/04/26 04:14:06     raw rectangles 1, bytes 16396
+02/04/26 04:14:06     zlib rectangles 349, bytes 912602
+02/04/26 04:14:06   raw bytes equivalent 22158512, compression ratio 23.852056
+
+02/04/26 04:14:10 Got connection from client 127.0.0.1
+02/04/26 04:14:10 Using protocol version 3.8
+02/04/26 04:14:12 Full-control authentication passed by 127.0.0.1
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:14:12 Using zlib encoding for client 127.0.0.1
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:14:12 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:14:12 Pixel format for client 127.0.0.1:
+02/04/26 04:14:12   8 bpp, depth 6
+02/04/26 04:14:12   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:14:12 Using raw encoding for client 127.0.0.1
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:14:12 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:14:12 Using zlib encoding for client 127.0.0.1
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:14:12 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:14:12 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:14:12 Pixel format for client 127.0.0.1:
+02/04/26 04:14:12   32 bpp, depth 24, little endian
+02/04/26 04:14:12   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:14:12   no translation needed
+02/04/26 04:14:17 Client 127.0.0.1 gone
+02/04/26 04:14:17 Statistics:
+02/04/26 04:14:17   key events received 0, pointer events 33
+02/04/26 04:14:17   framebuffer updates 3, rectangles 52, bytes 29668
+02/04/26 04:14:17     cursor shape updates 3, bytes 1092
+02/04/26 04:14:17     raw rectangles 1, bytes 16396
+02/04/26 04:14:17     zlib rectangles 48, bytes 12180
+02/04/26 04:14:17   raw bytes equivalent 3948580, compression ratio 138.178191
+
+02/04/26 04:14:34 Got connection from client 127.0.0.1
+02/04/26 04:14:34 Using protocol version 3.8
+02/04/26 04:14:37 Full-control authentication passed by 127.0.0.1
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:14:37 Using zlib encoding for client 127.0.0.1
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:14:37 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:14:37 Pixel format for client 127.0.0.1:
+02/04/26 04:14:37   8 bpp, depth 6
+02/04/26 04:14:37   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:14:37 Using raw encoding for client 127.0.0.1
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:14:37 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:14:37 Using zlib encoding for client 127.0.0.1
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:14:37 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:14:37 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:14:37 Pixel format for client 127.0.0.1:
+02/04/26 04:14:37   32 bpp, depth 24, little endian
+02/04/26 04:14:37   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:14:37   no translation needed
+02/04/26 04:14:41 Client 127.0.0.1 gone
+02/04/26 04:14:41 Statistics:
+02/04/26 04:14:41   key events received 0, pointer events 2
+02/04/26 04:14:41   framebuffer updates 3, rectangles 52, bytes 29668
+02/04/26 04:14:41     cursor shape updates 3, bytes 1092
+02/04/26 04:14:41     raw rectangles 1, bytes 16396
+02/04/26 04:14:41     zlib rectangles 48, bytes 12180
+02/04/26 04:14:41   raw bytes equivalent 3948580, compression ratio 138.178191
+
+02/04/26 04:14:55 Got connection from client 127.0.0.1
+02/04/26 04:14:55 Using protocol version 3.8
+02/04/26 04:14:56 Full-control authentication passed by 127.0.0.1
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:14:56 Using zlib encoding for client 127.0.0.1
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:14:56 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:14:56 Pixel format for client 127.0.0.1:
+02/04/26 04:14:56   8 bpp, depth 6
+02/04/26 04:14:56   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:14:56 Using raw encoding for client 127.0.0.1
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:14:56 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:14:56 Using zlib encoding for client 127.0.0.1
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:14:56 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:14:56 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:14:56 Pixel format for client 127.0.0.1:
+02/04/26 04:14:56   32 bpp, depth 24, little endian
+02/04/26 04:14:56   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:14:56   no translation needed
+02/04/26 04:17:04 Client 127.0.0.1 gone
+02/04/26 04:17:04 Statistics:
+02/04/26 04:17:04   key events received 9, pointer events 2
+02/04/26 04:17:04   framebuffer updates 3, rectangles 52, bytes 29668
+02/04/26 04:17:04     cursor shape updates 3, bytes 1092
+02/04/26 04:17:04     raw rectangles 1, bytes 16396
+02/04/26 04:17:04     zlib rectangles 48, bytes 12180
+02/04/26 04:17:04   raw bytes equivalent 3948580, compression ratio 138.178191
+
+02/04/26 04:18:07 Got connection from client 127.0.0.1
+02/04/26 04:18:07 Using protocol version 3.8
+02/04/26 04:18:08 Full-control authentication passed by 127.0.0.1
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:18:08 Using zlib encoding for client 127.0.0.1
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:18:08 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:18:08 Pixel format for client 127.0.0.1:
+02/04/26 04:18:08   8 bpp, depth 6
+02/04/26 04:18:08   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:18:08 Using raw encoding for client 127.0.0.1
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:18:08 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:18:08 Using zlib encoding for client 127.0.0.1
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:18:08 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:18:08 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:18:08 Pixel format for client 127.0.0.1:
+02/04/26 04:18:08   32 bpp, depth 24, little endian
+02/04/26 04:18:08   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:18:08   no translation needed
+02/04/26 04:18:14 Client 127.0.0.1 gone
+02/04/26 04:18:14 Statistics:
+02/04/26 04:18:14   key events received 0, pointer events 2
+02/04/26 04:18:14   framebuffer updates 3, rectangles 52, bytes 29668
+02/04/26 04:18:14     cursor shape updates 3, bytes 1092
+02/04/26 04:18:14     raw rectangles 1, bytes 16396
+02/04/26 04:18:14     zlib rectangles 48, bytes 12180
+02/04/26 04:18:14   raw bytes equivalent 3948580, compression ratio 138.178191
+
+02/04/26 04:18:16 Got connection from client 127.0.0.1
+02/04/26 04:18:16 Using protocol version 3.8
+02/04/26 04:18:19 Full-control authentication passed by 127.0.0.1
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:18:19 Using zlib encoding for client 127.0.0.1
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:18:19 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:18:19 Pixel format for client 127.0.0.1:
+02/04/26 04:18:19   8 bpp, depth 6
+02/04/26 04:18:19   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:18:19 Using raw encoding for client 127.0.0.1
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:18:19 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:18:19 Using zlib encoding for client 127.0.0.1
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:18:19 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:18:19 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:18:19 Pixel format for client 127.0.0.1:
+02/04/26 04:18:19   32 bpp, depth 24, little endian
+02/04/26 04:18:19   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:18:19   no translation needed
+02/04/26 04:21:46 Client 127.0.0.1 gone
+02/04/26 04:21:46 Statistics:
+02/04/26 04:21:46   key events received 0, pointer events 332
+02/04/26 04:21:46   framebuffer updates 3, rectangles 52, bytes 29668
+02/04/26 04:21:46     cursor shape updates 3, bytes 1092
+02/04/26 04:21:46     raw rectangles 1, bytes 16396
+02/04/26 04:21:46     zlib rectangles 48, bytes 12180
+02/04/26 04:21:46   raw bytes equivalent 3948580, compression ratio 138.178191
+
+02/04/26 04:22:28 Got connection from client 127.0.0.1
+02/04/26 04:22:28 Using protocol version 3.8
+02/04/26 04:22:30 Full-control authentication passed by 127.0.0.1
+02/04/26 04:22:30 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:30 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:30 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:30 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:30 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:31 Using zlib encoding for client 127.0.0.1
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:31 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:31 Pixel format for client 127.0.0.1:
+02/04/26 04:22:31   8 bpp, depth 6
+02/04/26 04:22:31   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:22:31 Using raw encoding for client 127.0.0.1
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:31 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:31 Using zlib encoding for client 127.0.0.1
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:31 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:31 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:31 Pixel format for client 127.0.0.1:
+02/04/26 04:22:31   32 bpp, depth 24, little endian
+02/04/26 04:22:31   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:22:31   no translation needed
+02/04/26 04:22:34 Client 127.0.0.1 gone
+02/04/26 04:22:34 Statistics:
+02/04/26 04:22:34   key events received 0, pointer events 2
+02/04/26 04:22:34   framebuffer updates 3, rectangles 52, bytes 29668
+02/04/26 04:22:34     cursor shape updates 3, bytes 1092
+02/04/26 04:22:34     raw rectangles 1, bytes 16396
+02/04/26 04:22:34     zlib rectangles 48, bytes 12180
+02/04/26 04:22:34   raw bytes equivalent 3948580, compression ratio 138.178191
+
+02/04/26 04:22:36 Got connection from client 127.0.0.1
+02/04/26 04:22:36 Using protocol version 3.8
+02/04/26 04:22:38 Client 127.0.0.1 gone
+02/04/26 04:22:38 Statistics:
+02/04/26 04:22:38   framebuffer updates 0, rectangles 0, bytes 0
+
+02/04/26 04:22:40 Got connection from client 127.0.0.1
+02/04/26 04:22:40 Using protocol version 3.8
+02/04/26 04:22:42 Full-control authentication passed by 127.0.0.1
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:42 Using zlib encoding for client 127.0.0.1
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:42 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:42 Pixel format for client 127.0.0.1:
+02/04/26 04:22:42   8 bpp, depth 6
+02/04/26 04:22:42   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:22:42 Using raw encoding for client 127.0.0.1
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:42 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:42 Using zlib encoding for client 127.0.0.1
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:42 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:42 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:42 Pixel format for client 127.0.0.1:
+02/04/26 04:22:42   32 bpp, depth 24, little endian
+02/04/26 04:22:42   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:22:42   no translation needed
+02/04/26 04:22:45 Client 127.0.0.1 gone
+02/04/26 04:22:45 Statistics:
+02/04/26 04:22:45   key events received 0, pointer events 2
+02/04/26 04:22:45   framebuffer updates 3, rectangles 52, bytes 29668
+02/04/26 04:22:45     cursor shape updates 3, bytes 1092
+02/04/26 04:22:45     raw rectangles 1, bytes 16396
+02/04/26 04:22:45     zlib rectangles 48, bytes 12180
+02/04/26 04:22:45   raw bytes equivalent 3948580, compression ratio 138.178191
+
+02/04/26 04:22:47 Got connection from client 127.0.0.1
+02/04/26 04:22:47 Using protocol version 3.8
+02/04/26 04:22:47 Full-control authentication passed by 127.0.0.1
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:47 Using zlib encoding for client 127.0.0.1
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:47 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:47 Pixel format for client 127.0.0.1:
+02/04/26 04:22:47   8 bpp, depth 6
+02/04/26 04:22:47   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:22:47 Using raw encoding for client 127.0.0.1
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:47 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:47 Using zlib encoding for client 127.0.0.1
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:47 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:47 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:47 Pixel format for client 127.0.0.1:
+02/04/26 04:22:47   32 bpp, depth 24, little endian
+02/04/26 04:22:47   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:22:47   no translation needed
+02/04/26 04:22:50 Client 127.0.0.1 gone
+02/04/26 04:22:50 Statistics:
+02/04/26 04:22:50   key events received 0, pointer events 2
+02/04/26 04:22:50   framebuffer updates 3, rectangles 52, bytes 29668
+02/04/26 04:22:50     cursor shape updates 3, bytes 1092
+02/04/26 04:22:50     raw rectangles 1, bytes 16396
+02/04/26 04:22:50     zlib rectangles 48, bytes 12180
+02/04/26 04:22:50   raw bytes equivalent 3948580, compression ratio 138.178191
+
+02/04/26 04:22:52 Got connection from client 127.0.0.1
+02/04/26 04:22:52 Using protocol version 3.8
+02/04/26 04:22:52 Full-control authentication passed by 127.0.0.1
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:52 Using zlib encoding for client 127.0.0.1
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:52 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:52 Pixel format for client 127.0.0.1:
+02/04/26 04:22:52   8 bpp, depth 6
+02/04/26 04:22:52   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:22:52 Using raw encoding for client 127.0.0.1
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:52 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:52 Using zlib encoding for client 127.0.0.1
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:52 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:52 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:52 Pixel format for client 127.0.0.1:
+02/04/26 04:22:52   32 bpp, depth 24, little endian
+02/04/26 04:22:52   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:22:52   no translation needed
+02/04/26 04:22:55 Client 127.0.0.1 gone
+02/04/26 04:22:55 Statistics:
+02/04/26 04:22:55   key events received 0, pointer events 2
+02/04/26 04:22:55   framebuffer updates 3, rectangles 52, bytes 29668
+02/04/26 04:22:55     cursor shape updates 3, bytes 1092
+02/04/26 04:22:55     raw rectangles 1, bytes 16396
+02/04/26 04:22:55     zlib rectangles 48, bytes 12180
+02/04/26 04:22:55   raw bytes equivalent 3948580, compression ratio 138.178191
+
+02/04/26 04:22:57 Got connection from client 127.0.0.1
+02/04/26 04:22:57 Using protocol version 3.8
+02/04/26 04:22:57 Full-control authentication passed by 127.0.0.1
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:57 Using zlib encoding for client 127.0.0.1
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:57 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:57 Pixel format for client 127.0.0.1:
+02/04/26 04:22:57   8 bpp, depth 6
+02/04/26 04:22:57   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:22:57 Using raw encoding for client 127.0.0.1
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:57 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:57 Using zlib encoding for client 127.0.0.1
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:57 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:57 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:57 Pixel format for client 127.0.0.1:
+02/04/26 04:22:57   32 bpp, depth 24, little endian
+02/04/26 04:22:57   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:22:57   no translation needed
+02/04/26 04:22:57 Client 127.0.0.1 gone
+02/04/26 04:22:57 Statistics:
+02/04/26 04:22:57   key events received 0, pointer events 1
+02/04/26 04:22:57   framebuffer updates 3, rectangles 52, bytes 29668
+02/04/26 04:22:57     cursor shape updates 3, bytes 1092
+02/04/26 04:22:57     raw rectangles 1, bytes 16396
+02/04/26 04:22:57     zlib rectangles 48, bytes 12180
+02/04/26 04:22:57   raw bytes equivalent 3948580, compression ratio 138.178191
+
+02/04/26 04:22:59 Got connection from client 127.0.0.1
+02/04/26 04:22:59 Using protocol version 3.8
+02/04/26 04:22:59 Full-control authentication passed by 127.0.0.1
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:59 Using zlib encoding for client 127.0.0.1
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:59 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:59 Pixel format for client 127.0.0.1:
+02/04/26 04:22:59   8 bpp, depth 6
+02/04/26 04:22:59   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:22:59 Using raw encoding for client 127.0.0.1
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:59 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:22:59 Using zlib encoding for client 127.0.0.1
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:22:59 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:22:59 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:22:59 Pixel format for client 127.0.0.1:
+02/04/26 04:22:59   32 bpp, depth 24, little endian
+02/04/26 04:22:59   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:22:59   no translation needed
+02/04/26 04:22:59 Client 127.0.0.1 gone
+02/04/26 04:22:59 Statistics:
+02/04/26 04:22:59   key events received 0, pointer events 2
+02/04/26 04:22:59   framebuffer updates 3, rectangles 52, bytes 29668
+02/04/26 04:22:59     cursor shape updates 3, bytes 1092
+02/04/26 04:22:59     raw rectangles 1, bytes 16396
+02/04/26 04:22:59     zlib rectangles 48, bytes 12180
+02/04/26 04:22:59   raw bytes equivalent 3948580, compression ratio 138.178191
+
+02/04/26 04:23:01 Got connection from client 127.0.0.1
+02/04/26 04:23:01 Using protocol version 3.8
+02/04/26 04:23:01 Full-control authentication passed by 127.0.0.1
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:23:01 Using zlib encoding for client 127.0.0.1
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:23:01 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:23:01 Pixel format for client 127.0.0.1:
+02/04/26 04:23:01   8 bpp, depth 6
+02/04/26 04:23:01   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:23:01 Using raw encoding for client 127.0.0.1
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:23:01 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:23:01 Using zlib encoding for client 127.0.0.1
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:23:01 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:23:01 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:23:01 Pixel format for client 127.0.0.1:
+02/04/26 04:23:01   32 bpp, depth 24, little endian
+02/04/26 04:23:01   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:23:01   no translation needed
+02/04/26 04:23:40 Client 127.0.0.1 gone
+02/04/26 04:23:40 Statistics:
+02/04/26 04:23:40   key events received 0, pointer events 2
+02/04/26 04:23:40   framebuffer updates 3, rectangles 52, bytes 29668
+02/04/26 04:23:40     cursor shape updates 3, bytes 1092
+02/04/26 04:23:40     raw rectangles 1, bytes 16396
+02/04/26 04:23:40     zlib rectangles 48, bytes 12180
+02/04/26 04:23:40   raw bytes equivalent 3948580, compression ratio 138.178191
+
+02/04/26 04:26:34 Got connection from client 127.0.0.1
+02/04/26 04:26:34 Using protocol version 3.8
+02/04/26 04:26:34 Full-control authentication passed by 127.0.0.1
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:26:34 Using zlib encoding for client 127.0.0.1
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:26:34 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:26:34 Pixel format for client 127.0.0.1:
+02/04/26 04:26:34   8 bpp, depth 6
+02/04/26 04:26:34   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:26:34 Using raw encoding for client 127.0.0.1
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:26:34 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:26:34 Using zlib encoding for client 127.0.0.1
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:26:34 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:26:34 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:26:34 Pixel format for client 127.0.0.1:
+02/04/26 04:26:34   32 bpp, depth 24, little endian
+02/04/26 04:26:34   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:26:34   no translation needed
+02/04/26 04:26:47 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:26:47 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:26:47 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:26:47 Using hextile encoding for client 127.0.0.1
+02/04/26 04:26:47 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:26:47 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:26:47 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:26:47 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:26:47 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:26:49 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:26:49 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:26:49 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:26:49 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:26:49 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:26:49 Using zlib encoding for client 127.0.0.1
+02/04/26 04:26:49 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:26:49 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:26:49 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:27:28 Pixel format for client 127.0.0.1:
+02/04/26 04:27:28   32 bpp, depth 24, little endian
+02/04/26 04:27:28   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:27:28   no translation needed
+02/04/26 04:27:39 Client 127.0.0.1 gone
+02/04/26 04:27:39 Statistics:
+02/04/26 04:27:39   key events received 9, pointer events 77
+02/04/26 04:27:39   framebuffer updates 5, rectangles 77, bytes 39232
+02/04/26 04:27:39     cursor shape updates 4, bytes 1776
+02/04/26 04:27:39     raw rectangles 1, bytes 16396
+02/04/26 04:27:39     zlib rectangles 72, bytes 21060
+02/04/26 04:27:39   raw bytes equivalent 7094320, compression ratio 189.404101
+
+02/04/26 04:29:40 Got connection from client 127.0.0.1
+02/04/26 04:29:40 Using protocol version 3.8
+02/04/26 04:29:40 Full-control authentication passed by 127.0.0.1
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:29:40 Using zlib encoding for client 127.0.0.1
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:29:40 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:29:40 Pixel format for client 127.0.0.1:
+02/04/26 04:29:40   8 bpp, depth 6
+02/04/26 04:29:40   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:29:40 Using raw encoding for client 127.0.0.1
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:29:40 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:29:40 Using zlib encoding for client 127.0.0.1
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:29:40 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:29:40 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:29:40 Pixel format for client 127.0.0.1:
+02/04/26 04:29:40   32 bpp, depth 24, little endian
+02/04/26 04:29:40   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:29:40   no translation needed
+02/04/26 04:33:04 Client 127.0.0.1 gone
+02/04/26 04:33:04 Statistics:
+02/04/26 04:33:04   key events received 0, pointer events 76
+02/04/26 04:33:04   framebuffer updates 3, rectangles 52, bytes 29668
+02/04/26 04:33:04     cursor shape updates 3, bytes 1092
+02/04/26 04:33:04     raw rectangles 1, bytes 16396
+02/04/26 04:33:04     zlib rectangles 48, bytes 12180
+02/04/26 04:33:04   raw bytes equivalent 3948580, compression ratio 138.178191
+
+02/04/26 04:33:14 Got connection from client 127.0.0.1
+02/04/26 04:33:14 Using protocol version 3.8
+02/04/26 04:33:14 Full-control authentication passed by 127.0.0.1
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:33:14 Using zlib encoding for client 127.0.0.1
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:33:14 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:33:14 Pixel format for client 127.0.0.1:
+02/04/26 04:33:14   8 bpp, depth 6
+02/04/26 04:33:14   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:33:14 Using raw encoding for client 127.0.0.1
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:33:14 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:33:14 Using zlib encoding for client 127.0.0.1
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:33:14 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:33:14 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:33:14 Pixel format for client 127.0.0.1:
+02/04/26 04:33:14   32 bpp, depth 24, little endian
+02/04/26 04:33:14   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:33:14   no translation needed
+02/04/26 04:34:31 Client 127.0.0.1 gone
+02/04/26 04:34:31 Statistics:
+02/04/26 04:34:31   key events received 0, pointer events 2
+02/04/26 04:34:31   framebuffer updates 3, rectangles 52, bytes 29668
+02/04/26 04:34:31     cursor shape updates 3, bytes 1092
+02/04/26 04:34:31     raw rectangles 1, bytes 16396
+02/04/26 04:34:31     zlib rectangles 48, bytes 12180
+02/04/26 04:34:31   raw bytes equivalent 3948580, compression ratio 138.178191
+
+02/04/26 04:35:06 Got connection from client 127.0.0.1
+02/04/26 04:35:06 Using protocol version 3.8
+02/04/26 04:35:06 Full-control authentication passed by 127.0.0.1
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:35:06 Using zlib encoding for client 127.0.0.1
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:35:06 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:35:06 Pixel format for client 127.0.0.1:
+02/04/26 04:35:06   8 bpp, depth 6
+02/04/26 04:35:06   true colour: max r 3 g 3 b 3, shift r 4 g 2 b 0
+02/04/26 04:35:06 Using raw encoding for client 127.0.0.1
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:35:06 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding 24
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding 16
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding 22
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding 21
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding 15
+02/04/26 04:35:06 Using zlib encoding for client 127.0.0.1
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding -314
+02/04/26 04:35:06 Enabling full-color cursor updates for client 127.0.0.1
+02/04/26 04:35:06 rfbProcessClientNormalMessage: ignoring unknown encoding -223
+02/04/26 04:35:06 Pixel format for client 127.0.0.1:
+02/04/26 04:35:06   32 bpp, depth 24, little endian
+02/04/26 04:35:06   true colour: max r 255 g 255 b 255, shift r 16 g 8 b 0
+02/04/26 04:35:06   no translation needed
+02/04/26 04:55:44 Client 127.0.0.1 gone
+02/04/26 04:55:44 Statistics:
+02/04/26 04:55:44   key events received 0, pointer events 27
+02/04/26 04:55:44   framebuffer updates 3, rectangles 52, bytes 29668
+02/04/26 04:55:44     cursor shape updates 3, bytes 1092
+02/04/26 04:55:44     raw rectangles 1, bytes 16396
+02/04/26 04:55:44     zlib rectangles 48, bytes 12180
+02/04/26 04:55:44   raw bytes equivalent 3948580, compression ratio 138.178191

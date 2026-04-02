@@ -1,0 +1,24 @@
+[CLIENT] 0x400005
+  [CLIENT_LEADER] 0x400001
+  [RES_NAME] mousepad
+  [RES_CLASS] Mousepad
+  [WM_NAME] /root/my_test.py - Mousepad
+  [WM_COMMAND] (1) "mousepad"
+  [GEOMETRY] (365,115,640,480)
+  [GEOMETRY-MAXIMIZED] (365,115,640,480)
+  [SCREEN] 0
+  [DESK] 0
+  [FLAGS] 0x10080
+[CLIENT] 0x80031e
+  [CLIENT_ID] 22d0679e4-0aac-4a76-8ebc-adfa02bc7f04
+  [CLIENT_LEADER] 0x800001
+  [WINDOW_ROLE] xfce4-terminal-1774771564-73953776
+  [RES_NAME] xfce4-terminal
+  [RES_CLASS] Xfce4-terminal
+  [WM_NAME] Terminal - root@localhost: ~/Desktop
+  [WM_COMMAND] (1) "xfce4-terminal"
+  [GEOMETRY] (5,56,818,483)
+  [GEOMETRY-MAXIMIZED] (5,56,818,483)
+  [SCREEN] 0
+  [DESK] 0
+  [FLAGS] 0x10080

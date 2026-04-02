@@ -1,0 +1,13 @@
+Xsession: X session started for  at Sun Mar 29 07:09:57 AM UTC 2026
+dbus-update-activation-environment: error: unable to connect to D-Bus: /usr/bin/dbus-launch terminated abnormally without any error message
+X Error of failed request:  BadValue (integer parameter out of range for operation)
+  Major opcode of failed request:  109 (X_ChangeHosts)
+  Value in failed request:  0x5
+  Serial number of failed request:  6
+  Current serial number in output stream:  8
+localuser:root being added to access control list
+dbus-update-activation-environment: error: unable to connect to D-Bus: /usr/bin/dbus-launch terminated abnormally without any error message
+/usr/bin/x-session-manager: X server already running on display :1
+dbus-update-activation-environment: error: unable to connect to D-Bus: /usr/bin/dbus-launch terminated abnormally without any error message
+
+(process:5366): xfce4-session-CRITICAL **: 07:09:58.533: dbus-launch not found, the desktop will not work properly!
